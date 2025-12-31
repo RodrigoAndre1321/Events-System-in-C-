@@ -1,0 +1,7 @@
+.vs/
+bin/
+out/
+*.exe
+*.o
+*.obj
+*.txt
